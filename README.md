@@ -1,16 +1,26 @@
-## Hi there 👋
+# Yo, I'm Husky729 🍵
 
-<!--
-**Husky729/Husky729** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer who is never far from drones
 
-Here are some ideas to get you started:
+I'm a self-taught programmer. There is always a bug. Writing from Cambridge United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Off the clock
+
+- ⚡ I learned Git before I learned HTML.
+
+## Quick intro
+
+- 🌱 Learning Arabic and Italian
+- 📍 Based in Cambridge United States
+- ⚡ Enjoys tea and drones
+- 💬 Ask me about developer tooling
+
+## Things I build with
+
+- Perl
+- C & Linux
+- Dart
+- Python & PyTorch
+- Rust
+
+_Have a good one!_
